@@ -2,7 +2,7 @@
 - 👀 I became interested in coding when I wanted to modify something to adhere to my desires
 - 🌱 I'm quite the noob, only self taught via reverse engineering using trial and error.. much error...
 
-- 📫 How to reach me: alexflu009@gmail.com
+- 📫 Find me on GitHub as [@Alexflu](https://github.com/Alexflu).
 
 
 i like coffee and hope you like coffee too.. lets get one together sometime...
